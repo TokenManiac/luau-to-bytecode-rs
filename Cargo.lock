@@ -63,9 +63,9 @@ dependencies = [
 
 [[package]]
 name = "luau0-src"
-version = "0.24.0+luau747"
+version = "0.24.1+luau748"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "806b0b204f3f41d45c983a039fd337395ba73eb03035e99c3fc99f1cf3ece865"
+checksum = "ab2f621c6f730cd6bce953ba86144e1c3acd1e7b4f0032bfac14d31ea2c9fb34"
 dependencies = [
  "cc",
 ]
